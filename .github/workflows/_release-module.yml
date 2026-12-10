@@ -62,13 +62,8 @@ jobs:
       skip_if_published: ${{ !inputs.force_build }}
 
       # ─── Variants (edit here, not in each caller) ───────────────────
-      # windows-x86_64 is a mingw CROSS build — an ordinary Linux runner
-      # produces the PE — and is opt-in upstream, so the full list has to
-      # be spelled out rather than left to the action's default. A module
-      # whose flake does not expose `packages.x86_64-windows` fails only
-      # that leg; the other three still publish as a partial release.
-      # Publish for macOS Apple Silicon, Linux x86_64, and Windows x86_64
-      variants: "darwin-arm64,linux-amd64,windows-x86_64"
+      # Publish for macOS Apple Silicon and Linux x86_64
+      variants: "darwin-arm64,linux-amd64"
 
       # ─── Runners and Nix cache (set by variables, not edited here) ───
       # Unset, every job runs GitHub-hosted and only reads the Logos cache.
