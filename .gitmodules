@@ -27,3 +27,7 @@
 [submodule "submodules/e-governance"]
 	path = submodules/e-governance
 	url = https://github.com/evice-labs/e-governance
+[submodule "submodules/e-nft-gate"]
+	path = submodules/e-nft-gate
+	url = https://github.com/evice-labs/e-nft-gate.git
+	branch = main
