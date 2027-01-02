@@ -3,7 +3,7 @@
   "name": "evice-catalog",
   "displayName": "Evice Modules",
   "description": "Official Evice Labs module catalog for Logos Basecamp.",
-  "homepage": "https://github.com/evice-labs/evice-catalog",
-  "indexUrl": "https://github.com/evice-labs/evice-catalog/releases/download/index/index.json",
+  "homepage": "https://github.com/evice-labs/e-catalog",
+  "indexUrl": "https://github.com/evice-labs/e-catalog/releases/download/index/index.json",
   "trustedSigners": []
 }
